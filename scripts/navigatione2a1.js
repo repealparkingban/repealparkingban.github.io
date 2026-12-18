@@ -540,6 +540,7 @@ console.log('navigation.js is loading...');
     }
 
     function actuallyCheckWrapping(windowWidth, now) {
+        windowWidth = $(window).width(); // use current width, not the (possibly stale) one captured before requestAnimationFrame
         // FIX: Final check to ensure overlay isn't open
         if (state.overlayOpen) {
             return;
