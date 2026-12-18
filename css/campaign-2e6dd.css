@@ -76,7 +76,5 @@
 }
 
 /* Let the nav bar shrink so the menu stays visible longer */
-.tinyLogo { margin-left: clamp(10px, 3vw, 60px) !important; flex-shrink: 1; }
-.tinyLogo img { max-height: clamp(30px, 3.5vw, 50px) !important; }
 .menu { margin-right: clamp(10px, 3vw, 60px) !important; }
-#navigation[data-template] .menu li a:link, #navigation[data-template] .menu li a:visited { font-size: clamp(14px, 1.3vw, 17px) !important; padding-left: clamp(6px, 0.9vw, 16px) !important; padding-right: clamp(6px, 0.9vw, 16px) !important; }
+#navigation[data-template] .menu li a:link, #navigation[data-template] .menu li a:visited { font-size: clamp(14px, 1.1vw, 17px) !important; padding-left: clamp(6px, 0.7vw, 16px) !important; padding-right: clamp(6px, 0.7vw, 16px) !important; }
